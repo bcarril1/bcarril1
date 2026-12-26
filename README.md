@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hello, I'm Benjamin Carrillo
+I own the data and automation platform behind a Shopify e-commerce brand, end to end:
+from discovery with the teams who feel the pain to production systems that run every day,
+with alerts when a human needs to step in.
 
-<!--
-**bcarril1/bcarril1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Built:** order and returns pipelines (Shopify, ShipStation, USPS) · a unified marketing
+  data layer (Meta, Google Ads, Klaviyo) feeding daily leadership reports · warehouse tooling ·
+  Slack ops alerts · AI agents with human-approval controls
+- **Stack:** Python, SQL, Postgres, GCP (App Engine, Cloud Run, Cloud Functions, Cloud Tasks), Shopify APIs, MCP
+- **How I work:** start with the people, ship something small that works, then harden it
+  with tests, monitoring and docs
+- **Leveling up:** dbt · Terraform · CI/CD · evals for LLM systems
+- **Background:** PhD in mathematics (number theory), ASU
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ [LinkedIn](https://www.linkedin.com/in/benjamin-carrillo) · Phoenix, AZ
