@@ -10,6 +10,8 @@ with alerts when a human needs to step in.
 - **How I work:** start with the people, ship something small that works, then harden it
   with tests, monitoring and docs
 - **Leveling up:** dbt · Terraform · CI/CD · evals for LLM systems
-- **Background:** PhD in mathematics (number theory), ASU
+- **Background:** PhD in mathematics (number theory), ASU · published in the
+  [*Journal of Number Theory*](https://doi.org/10.1016/j.jnt.2024.02.010) ([free version](https://arxiv.org/abs/2305.00357))
+
 
  [LinkedIn](https://www.linkedin.com/in/benjamin-carrillo) · Phoenix, AZ
